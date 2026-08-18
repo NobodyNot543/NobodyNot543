@@ -27,7 +27,7 @@ Lo que más construyo: plataformas multi-tenant con RBAC, pipelines de IA (trans
 
 ## Proyectos destacados
 
-### Simpplee Analytics — Plataforma de auditoría de call centers con IA
+### Nobody Analytics — Plataforma de auditoría de call centers con IA
 SaaS B2B multi-tenant para evaluar el desempeño de agentes en call centers. Importa grabaciones desde Google Drive, las transcribe con Whisper y las evalúye con GPT-4 contra criterios configurables por empresa.
 
 - Arquitectura RBAC de 5 niveles (superadmin → admin → supervisor → analista → asesor) con aislamiento de datos por empresa.
