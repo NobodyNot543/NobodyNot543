@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 233 36" width="233" height="36" role="img" aria-label="OPEN TO REMOTE WORK">
+<defs><clipPath id="frame"><rect width="233" height="36" rx="6"/></clipPath>
+<pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#00e5a0" fill-opacity=".14"/></pattern>
+<radialGradient id="glow"><stop offset="0" stop-color="#00e5a0" stop-opacity=".25"/><stop offset="1" stop-color="#00e5a0" stop-opacity="0"/></radialGradient>
+<linearGradient id="scan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00e5a0" stop-opacity="0"/><stop offset="1" stop-color="#00e5a0" stop-opacity=".13"/></linearGradient></defs>
+<style>text{font-family:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",Menlo,monospace;white-space:pre}.cur{animation:blink 1s steps(1) infinite}@keyframes blink{50%{fill-opacity:0}}.scan{animation:scan 6s linear infinite}@keyframes scan{from{transform:translateY(-40px)}to{transform:translateY(36px)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}.scan{display:none}}</style>
+<g clip-path="url(#frame)"><rect width="233" height="36" fill="#000"/><rect width="233" height="36" fill="url(#dots)"/>
+<path transform="translate(14 10) scale(.68)" d="M13 0 3 14h7l-1 10L20 9h-8z" fill="#00e5a0"/><text x="42" y="23" font-size="13" fill="#e8e8e8" font-weight="700" text-anchor="start" style="letter-spacing:1.2px">OPEN TO REMOTE WORK</text></g><rect x=".5" y=".5" width="232" height="35" rx="6" fill="none" stroke="#0f2a22"/></svg>

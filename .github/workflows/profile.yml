@@ -1,0 +1,39 @@
+name: Actualizar perfil
+
+on:
+  schedule:
+    - cron: "17 */12 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+concurrency: profile
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Estadísticas, lenguajes y racha
+        run: node scripts/stats.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Serpiente de contribuciones
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            .github/assets/snake.svg?color_snake=#00e5a0&color_dots=#0b1512,#0f3d2e,#007a56,#00b37d,#00e5a0
+
+      - name: Guardar cambios
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add .github/assets
+          git diff --staged --quiet || (git commit -m "chore: actualizar estadísticas del perfil" && git pull --rebase && git push)

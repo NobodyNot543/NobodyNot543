@@ -1,18 +1,18 @@
-<h1 align="center">NobodyNot543</h1>
-<p align="center">
-  <b>Full-Stack Developer · AI Automation Engineer</b><br>
-  <sub>Construyo plataformas SaaS, agentes con LLMs y sistemas de automatización end-to-end</sub>
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="mailto:davidsantiagoarboleda33@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a href="https://github.com/NobodyNot543"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"></a>
-  <img src="https://img.shields.io/badge/Open%20to-Remote%20Work-2ea44f?style=for-the-badge">
-</p>
+<img src=".github/assets/header.svg" alt="NobodyNot543 — Full-Stack Developer · AI Automation Engineer" width="100%" />
 
----
+<img src=".github/assets/typing.svg" alt="fullstack_developer [online]" width="600" />
 
-## Sobre mí
+<a href="mailto:davidsantiagoarboleda33@gmail.com"><img src=".github/assets/btn-email.svg" alt="Email" height="36" /></a>
+<a href="https://github.com/NobodyNot543"><img src=".github/assets/btn-github.svg" alt="GitHub" height="36" /></a>
+<img src=".github/assets/btn-remote.svg" alt="Abierto a trabajo remoto" height="36" />
+
+</div>
+
+<img src=".github/assets/divider.svg" alt="" width="100%" />
+
+<img src=".github/assets/sec-whoami.svg" alt="Sobre mí" width="100%" />
 
 Desarrollador full-stack con **+4 años** construyendo aplicaciones web en producción. Me muevo cómodo en toda la pila — React en el cliente, Node.js/Express o FastAPI en el servidor, Prisma/Qdrant sobre bases relacionales y vectoriales — y tengo especial interés en los productos que combinan **datos, automatización e IA aplicada**.
 
@@ -23,9 +23,33 @@ Lo que más construyo: plataformas multi-tenant con RBAC, pipelines de IA (trans
 - Orquesto flujos asincrónicos: colas, workers en background, Socket.io para tiempo real.
 - Despliego con Docker Compose + Nginx/Traefik en EasyPanel, VPS propio o servicios gestionados.
 
----
+<img src=".github/assets/divider.svg" alt="" width="100%" />
 
-## Proyectos destacados
+<img src=".github/assets/sec-techstack.svg" alt="Stack" width="100%" />
+
+<img src=".github/assets/stack.svg" alt="TypeScript, React, Next.js, Node.js, Express, Python, FastAPI, Rust, .NET, PostgreSQL, MySQL, Qdrant, OpenAI, Groq, RAG, MCP, Docker, Nginx y más" width="100%" />
+
+<img src=".github/assets/divider.svg" alt="" width="100%" />
+
+<img src=".github/assets/sec-proyectos.svg" alt="Proyectos" width="100%" />
+
+<a href="https://github.com/NobodyNot543/Norbanner"><img src=".github/assets/project-norbanner.svg" alt="Norbanner — shell de escritorio estilo Caelestia para Windows, en Rust" width="100%" /></a>
+
+<div align="center">
+
+<a href="https://github.com/NobodyNot543/WinRaptor"><img src=".github/assets/project-winraptor.svg" alt="WinRaptor — optimizador de Windows reversible" width="49%" /></a>
+<a href="https://github.com/NobodyNot543/Nobody-igris"><img src=".github/assets/project-igris.svg" alt="Nobody-igris — asistente personal de IA local-first" width="49%" /></a>
+<a href="https://github.com/NobodyNot543/Nobody-Templates-Emails"><img src=".github/assets/project-emails.svg" alt="Nobody-Templates-Emails — emails con IA" width="49%" /></a>
+<img src=".github/assets/project-analytics.svg" alt="Nobody Analytics — auditoría de call centers con IA" width="49%" />
+<img src=".github/assets/project-workflows.svg" alt="Nobody-wwebs'workflows — workflows visuales para WhatsApp" width="49%" />
+<img src=".github/assets/project-niasql.svg" alt="Nobody-Nia-SQL.v2 — lenguaje natural a SQL con RAG" width="49%" />
+
+</div>
+
+<details>
+<summary><b>Ver los proyectos en detalle</b></summary>
+
+<br/>
 
 ### Nobody Analytics — Plataforma de auditoría de call centers con IA
 SaaS B2B multi-tenant para evaluar el desempeño de agentes en call centers. Importa grabaciones desde Google Drive, las transcribe con Whisper y las evalúye con GPT-4 contra criterios configurables por empresa.
@@ -43,14 +67,14 @@ Agente de voz conversacional con reconocimiento continuo de voz, TTS y 16 servid
 
 - Escucha continua con Web Speech API + streaming de Groq para conversación en tiempo real.
 - 16 integraciones MCP: Playwright (automatización web), terminal Windows, filesystem, GitHub API, Git CLI, SQLite, historial de conversación y reproducción de música.
-- UI estilo Google Meet con avatar animado, efectos de brillo y Framer Motion; memoria persistente via Google Drive.
+- UI estilo Google Meet con avatar animado, efectos de brillo y Framer Motion; memoria persistente vía Google Drive.
 
 `React 18` `TypeScript` `Groq API` `Web Speech API` `Kokoro-JS TTS` `Framer Motion` `MCP Servers` `Playwright`
 
 ---
 
 ### Nobody-wwebs'workflows — Constructor visual de workflows para WhatsApp
-Plataforma de automatización visual (similar a n8n) para orquestar bots de WhatsApp mediante nodos arrastrables. Editor React Flow con backend Node.js, logs en tiempo real via Socket.io y tablas SQLite dinámicas por workflow.
+Plataforma de automatización visual (similar a n8n) para orquestar bots de WhatsApp mediante nodos arrastrables. Editor React Flow con backend Node.js, logs en tiempo real vía Socket.io y tablas SQLite dinámicas por workflow.
 
 - Editor drag-and-drop de nodos con paneles de configuración y ejecución paso a paso con logs en vivo.
 - Gestión multi-sesión de WhatsApp Web con autenticación por QR, manejo de eventos de mensajes y control de estado por sesión.
@@ -91,70 +115,28 @@ Sistema de detección de presencia y movimiento usando varianza de señal WiFi y
 
 `Python` `Bleak (BLE)` `PyWiFi` `Groq API` `Rich (terminal UI)`
 
----
+</details>
 
-## Stack principal
+<img src=".github/assets/divider.svg" alt="" width="100%" />
 
-**Frontend**
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
-  <img src="https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black">
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white">
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white">
-  <img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white">
-  <img src="https://img.shields.io/badge/Zustand-000000?style=flat-square">
-  <img src="https://img.shields.io/badge/React_Flow-FF0072?style=flat-square">
-  <img src="https://img.shields.io/badge/Framer_Motion-EF0080?style=flat-square&logo=framer&logoColor=white">
-  <img src="https://img.shields.io/badge/Recharts-FF6384?style=flat-square">
-</p>
+<img src=".github/assets/sec-activity.svg" alt="Actividad en GitHub" width="100%" />
 
-**Backend**
-<p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white">
-  <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white">
-  <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white">
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white">
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white">
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white">
-  <img src="https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socket.io&logoColor=white">
-  <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white">
-</p>
+<div align="center">
 
-**IA & LLMs**
-<p>
-  <img src="https://img.shields.io/badge/OpenAI_GPT--4-412991?style=flat-square&logo=openai&logoColor=white">
-  <img src="https://img.shields.io/badge/Groq-F55036?style=flat-square">
-  <img src="https://img.shields.io/badge/Whisper-412991?style=flat-square&logo=openai&logoColor=white">
-  <img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square">
-  <img src="https://img.shields.io/badge/RAG_Pipelines-6B46C1?style=flat-square">
-  <img src="https://img.shields.io/badge/MCP_Servers-000000?style=flat-square">
-  <img src="https://img.shields.io/badge/Function_Calling-10A37F?style=flat-square">
-</p>
+<img src=".github/assets/stats.svg" alt="Estadísticas de GitHub" width="49%" />
+<img src=".github/assets/top-langs.svg" alt="Lenguajes más usados" width="49%" />
+<img src=".github/assets/streak.svg" alt="Racha de contribuciones" width="60%" />
 
-**Integraciones**
-<p>
-  <img src="https://img.shields.io/badge/Google_APIs-4285F4?style=flat-square&logo=google&logoColor=white">
-  <img src="https://img.shields.io/badge/WhatsApp_Web.js-25D366?style=flat-square&logo=whatsapp&logoColor=white">
-  <img src="https://img.shields.io/badge/Chatwoot-1F93FF?style=flat-square">
-  <img src="https://img.shields.io/badge/Playwright-45BA4B?style=flat-square&logo=playwright&logoColor=white">
-  <img src="https://img.shields.io/badge/Puppeteer-40B5A4?style=flat-square&logo=puppeteer&logoColor=white">
-</p>
+</div>
 
-**DevOps**
-<p>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
-  <img src="https://img.shields.io/badge/Docker_Compose-2496ED?style=flat-square&logo=docker&logoColor=white">
-  <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white">
-  <img src="https://img.shields.io/badge/EasyPanel-0E1117?style=flat-square">
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black">
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white">
-</p>
+<img src=".github/assets/divider.svg" alt="" width="100%" />
 
----
+<img src=".github/assets/sec-filosofia.svg" alt="Prefiero un MVP en producción que una arquitectura perfecta en un diagrama" width="100%" />
 
-## Cómo trabajo
+<details>
+<summary><b>Cómo trabajo</b></summary>
+
+<br/>
 
 - **Producto primero:** antes de codear entiendo el problema real; prefiero un MVP en producción que una arquitectura perfecta en un diagrama.
 - **TypeScript estricto** en frontend y backend: contratos compartidos, menos bugs en runtime.
@@ -163,24 +145,33 @@ Sistema de detección de presencia y movimiento usando varianza de señal WiFi y
 - **Commits atómicos:** cada cambio explica qué hace y por qué, no solo qué cambió.
 - **Verifico antes de declarar terminado:** build limpio, tipos sin errores y el happy-path manual antes de marcar done.
 
----
+</details>
 
-## Estadísticas
+<img src=".github/assets/divider.svg" alt="" width="100%" />
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=NobodyNot543&show_icons=true&hide_border=true&theme=tokyonight" height="165">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NobodyNot543&layout=compact&hide_border=true&theme=tokyonight" height="165">
-</p>
+<img src=".github/assets/sec-contribuciones.svg" alt="Contribuciones" width="100%" />
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=NobodyNot543&hide_border=true&theme=tokyonight" height="165">
-</p>
+<div align="center">
 
----
+<img src=".github/assets/snake.svg" alt="Serpiente recorriendo el gráfico de contribuciones" width="100%" />
 
-## Contacto
+</div>
 
-- Email — **davidsantiagoarboleda33@gmail.com**
-- GitHub — [@NobodyNot543](https://github.com/NobodyNot543)
+<img src=".github/assets/divider.svg" alt="" width="100%" />
 
-<p align="center"><sub>Abierto a colaboraciones remotas en proyectos de analítica, automatización con IA y plataformas SaaS.</sub></p>
+<img src=".github/assets/sec-contacto.svg" alt="Contacto" width="100%" />
+
+<div align="center">
+
+Abierto a colaboraciones remotas en proyectos de analítica, automatización con IA y plataformas SaaS.
+
+<a href="mailto:davidsantiagoarboleda33@gmail.com"><img src=".github/assets/btn-email.svg" alt="Email" height="36" /></a>
+<a href="https://github.com/NobodyNot543"><img src=".github/assets/btn-github.svg" alt="GitHub" height="36" /></a>
+
+</div>
+
+<img src=".github/assets/footer.svg" alt="" width="100%" />
+
+<div align="center">
+  <sub>Full-Stack Developer · AI Automation Engineer | <a href="https://github.com/NobodyNot543">@NobodyNot543</a></sub>
+</div>
